@@ -1,0 +1,181 @@
+!
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+    /* STYLE GLOBAL */
+    body{
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f6fa;
+        color: #222;
+        text-align: center;
+    }
+    /* TITRES */
+    h1{
+        color: #0077ff;
+        font-size: 45px;
+        margin-top: 20px;
+        letter-spacing: 3px;
+    }
+
+    h2{
+        color: #444;
+        text-transform: uppercase;
+         margin-top: 40px;
+        }
+
+/* PARAGRAPHES */
+p{
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* LIENS */
+a{
+    color: #0077ff;
+    font-weight: bold;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+
+/* IMAGE */
+img{
+    width: 300px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+/* VIDEO */
+video{
+    border-radius: 10px;
+    margin: 20px 0;
+    width: 350px;
+}
+
+/* FORMULAIRE */
+section{
+    background: white;
+    width: 60%;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* INPUTS */
+input, textarea, select{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* CHECKBOX */
+input[type="checkbox"]{
+    width: auto;
+}
+
+/* SUBMIT */
+input[type="submit"]{
+    background: #0077ff;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 10px;
+    width: 50%;
+    transition: 0.3s;
+}
+input[type="submit"]:hover{
+    background: #0051aa;
+    transform: scale(1.05);
+}
+
+</style>
+
+    
+</head>
+<body>
+    <h1>BONNJOUR!</h1>
+    <p>EXERCICE.</p>
+<a href="./page.html">vers page.html</a> <br>
+ <img src="./1.png" alt="ICON"> 
+
+<audio src="./20.mpeg" controls> </audio> <br>
+
+    <video width="320" height="240" controls>auto play loop>
+<source src="2.mp4" type="Video/mp4"> <br>
+Your browser does not support the video tag. Please
+check the video extension.
+</video> <br> <br>
+
+
+
+
+<SECtion>
+    <h2>FORMLAIRE D'INSCRIPTION</h2>
+    <p>VEUILLEZ REMPLIRE CES CHAMPS.</p>
+   <form >
+
+    <label for="NOM"> NOM:>
+    <input type="text" id="NOM" name="NOM"><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email"><br><br>
+    <label for="numero">NUMERO</label>
+    <input type="NUMERO" value="NUMERO" name="numero"><br><br>
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+    <input type="checkbox" id="subscribe" name="subscribe" value="newsletter">
+    <label for="S'ABONNER"> Subscribe to newsletter</label><br><br>
+    <label for="GENRE">SELECTIONER VOTRE GENRE:</label>
+<SElect>
+    <option value="MASULIN">MASULIN</option>
+    <option value="FEMININ">FEMININ</option>
+    <option value="AUTRE">AUTRE</option>
+
+</SElect>
+    <br>
+    <label for="nationalite">CHOISIR VOTRE nationalite:</label>
+<SElect>
+
+    <option value="SENEGALAIS">SENEGALAIS</option>
+    <option value="CAMEROUNAIS">CAMEROUNAIS</option>
+    <option value="IVOIRIEN">IVOIRIEN</option>
+    <option value="GAMBIEN">GAMBIEN</option>
+
+    </SElect>
+   </form>
+
+
+   <FOrm>
+    <section>
+        <h2>CHOISIR VOS LOISIRS</h2>
+        <input type="checkbox" id="sport" name="loisir" value="sport">
+        <label for="sport"> Sport</label><br>
+        <input type="checkbox" id="lecture" name="loisir" value="lecture">
+        <label for="lecture"> Lecture</label><br>
+        <input type="checkbox" id="voyage" name="loisir" value="voyage">
+        <label for="voyage"> Voyage</label><br>
+        <input type="checkbox" id="musique" name="loisir" value="musique">
+        <label for="musique"> Musique</label><br>
+
+    </section>
+    </FOrm>
+    <br>
+    <input type="submit" value="SOUMETTRE">
+
+
+</Br>
+
+</body>
+</html>

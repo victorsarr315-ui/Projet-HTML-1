@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mon portefollio</title>
+
+    <!-- CSS  -->
+     <style>
+     *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    }
+        /* NAVBAR */
+        nav{
+            background: #0b938f;
+            padding: 15px ;
+        }
+         nav ul{
+            display: flex;
+            list-style: none;
+            justify-content: center;
+        }
+        nav li{
+            margin: 0 20px;
+        }
+        nav a{
+            color: rgb(9, 9, 9);
+            text-decoration: none;
+            font-weight: bold;
+         }
+          nav a:hover{
+            color: rgb(117, 21, 21);
+        }
+        
+        /* SECTIONS */
+        header, section{
+            padding: 60px 10%;
+            background-color: #d7f5f5;
+        }
+
+            
+            /* TITRES ENCADRÉS */
+            .encadre{
+                border: 2px solid #72260e;
+                border-radius: 10px;
+                padding: 10px 20px;
+                width: fit-content;
+                margin: 20px auto;
+                text-align: center;
+                background-color: #2c3c97;
+            }
+            
+            h1, h2{
+                text-transform: capitalize;
+                margin-top: 20px;}
+                
+                /* TABLEAU */
+                table{
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin-top: 20px;
+                }
+                
+                th, td{
+                    border: 1px solid rgb(118, 110, 110);
+                    padding: 10px;
+                    text-align: center;
+                }
+                table tr:hover{
+                    background-color: #26cbbd;
+                }
+                
+                /* FORMULAIRE */
+                form{
+                    width:50%;
+                    margin: auto;
+                    background-color: rgb(53, 138, 241);
+                    padding: 20px;
+                    border-radius:  10px;
+                }
+                
+                input, textarea{
+                     width:100%;
+                     padding: 10px;
+                     margin: 10px 0;
+                    }
+                    
+                    /* BOUTON */
+                    button{
+                        padding: 10px 30px;
+                        background-color: rgb(227, 224, 224);
+                         color: rgb(0, 0, 0);
+                         border: none;
+                         cursor: pointer;
+                        }
+                        
+                        button:hover{
+                            background-color: rgb(6, 110, 76);
+                        }
+                        
+                        /* FOOTER */
+                        footer{
+                        background-color: rgb(20, 149, 147);
+                        color: #100f0f;
+                        text-align: center;
+                        padding: 20px;
+                        }
+                    
+                    /*image ronde*/
+                    header img{
+                        width: 45%;
+                        display: flex;
+                        justify-content: center;
+                        margin: 40px 0;
+                    }
+
+                            form{
+                                background:white;
+                                border-radius:15px;
+                                padding:30px;
+                                box-shadow:0px 0px 12px rgba(0,0,0,0.2);
+                            }
+
+     </style>
+</head>
+<body>
+     <!-- BARRE DE NAVIGATION -->
+  <nav>
+    <ul>
+<li><a href="#accueil">accueil</a></li>
+<li><a href="#apropos">a propos</a></li>
+<li><a href="#travail">travail</a></li>
+<li><a href="#cv">cv</a></li>
+<li><a href="#contact">contact</a></li>
+    </ul>
+</nav>
+ <!-- SECTION ACCUEIL -->
+  <header id="accueil">
+    <h1>Bienvenue dans mon univers créatif</h1>
+    <img src="./1.jpeg" alt="photo de profil" width="200">
+    <p> Je m'appelle Victor Joseph Aly SARR étudiant, créateur, passionné par le digital et l’urbanisme.</p>
+    <ul>
+        <li>ETUDIANT MOTIVE</li>
+        <li>PASSIONNE PAR LE WEB</li>
+        <li>Travailleur et curieux</li>
+    </ul>
+    </header>
+
+     <!-- SECTION À PROPOS -->
+      <section id="apropos">
+        <h2>a propos de moi</h2>
+        <ARTicle>
+            <P>
+                 Je m’appelle Victor. Je suis passionné par le développement web 
+                et la création de sites interactifs.
+                 Curieux et rigoureux, j’aime apprendre de nouvelles technologies
+                  et réaliser des projets web qui allient design et performance
+
+            </P>
+
+        </ARTicle>
+        <img src="./C.jpeg" alt="CV" width="300">
+        </section>
+
+        <!-- SECTION TRAVAIL (TABLEAU) -->
+         <section id="travail">
+            <h2>mes travaux</h2>
+
+            <table border="1">
+                 <tr>
+                    <th>projet</th>
+                    <th>description</th>
+                    <th>Technologies</th>
+                    <th>Année</th>
+                    <th>lien</th>
+                    </tr>
+
+                    <tr>
+                        <td>portefolio personnel</td>
+                        <td>portefolio qui presente mon profil</td>
+                        <td>HTML</td>
+                        <td>2025</td>
+                        <td><a href="#accueil"> voir </a></td>
+                    </tr>
+
+                    <tr>
+                    <td>site web </td>
+                    <td>page web en html</td>
+                    <td>HTML</td>
+                    <td>2025</td>
+                    <td><a href="./indexx.html">voir le site</a></td>
+                    </tr>
+                    </table>
+                    </section>
+
+                    <!-- SECTION CV (VIDÉO) -->
+                     <section id="cv"> 
+                        <h2>VIDEO DE PRESENTATION</Video></h2>
+
+                        <video controls width="300"
+                        <source src="./222.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la vidéo.
+                        </video>
+
+                        </section>
+
+                        <!-- SECTION CONTACT (FORMULAIRE) -->
+                         <section id="contact">
+                            <h2>contactez moi</h2>
+
+                            <form>
+           
+            <label>Nom :</label>
+            <input type="text" placeholder="Votre nom" required>
+
+            <br><br>
+
+            <label>Email :</label>
+            <input type="email" placeholder="Votre email" required>
+
+            <br><br>
+
+            <label>Votre message :</label>
+            <textarea placeholder="Écrire ici..." required></textarea>
+
+            <br><br>
+
+            <button type="submit">Envoyer</button>
+        </form>
+                         </section>
+
+                          <!-- PIED DE PAGE -->
+                           <footer>
+
+                        <p> Portfolio réalisé par Victor SARR copyright 2025 mon portefolio</p>
+                           </footer>
+
+</body>
+</html>
+
+
+
+            
+
+            
+
